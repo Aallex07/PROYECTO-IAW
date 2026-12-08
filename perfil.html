@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="CSS/styles.css">
+  <link rel="icon" href="img/logo.png" type="image/x-icon">
+  <title>Titan Fitness - Mi perfil</title>
+</head>
+<body>
+  <div class="intranet">
+
+    <!-- BARRA LATERAL -->
+    <aside class="intranet__sidebar">
+      <a class="intranet__logo" href="index.html">TITAN</a>
+      <nav aria-label="Navegación zona de socios">
+        <ul class="intranet__menu">
+          <li><a href="panel.html">Panel</a></li>
+          <li><a href="fuerza.html">Fuerza</a></li>
+          <li><a href="clases.html">Clases</a></li>
+          <li><a class="activo" href="perfil.html">Mi perfil</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="intranet__contenido">
+      <h1>Mi perfil</h1>
+
+      <!-- DATOS PERSONALES -->
+      <section class="perfil__cabecera" aria-label="Datos personales">
+        <div class="perfil__avatar" aria-hidden="true">JP</div>
+
+        <form class="perfil__formulario" action="#" method="post">
+          <label class="sr-only" for="perfil-nombre">Nombre completo</label>
+          <input id="perfil-nombre" name="nombre" type="text" value="Juan Pérez" placeholder="Nombre completo" autocomplete="name">
+
+          <label class="sr-only" for="perfil-email">Correo electrónico</label>
+          <input id="perfil-email" name="email" type="email" value="juan.perez@email.com" placeholder="Correo electrónico" autocomplete="email">
+
+          <label class="sr-only" for="perfil-telefono">Teléfono</label>
+          <input id="perfil-telefono" name="telefono" type="tel" value="+34 600 123 456" placeholder="Teléfono" autocomplete="tel">
+
+          <button class="boton" type="submit">Guardar cambios</button>
+        </form>
+      </section>
+
+      <!-- ÚLTIMOS PAGOS -->
+      <section class="intranet__caja perfil__pagos">
+        <h2>Últimos pagos</h2>
+        <div class="tabla-contenedor">
+          <table class="tabla-datos">
+            <thead class="sr-only">
+              <tr>
+                <th scope="col">Fecha</th>
+                <th scope="col">Concepto</th>
+                <th scope="col">Importe</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>01/10/2026</td>
+                <td>Cuota octubre</td>
+                <td>29 €</td>
+              </tr>
+              <tr>
+                <td>01/09/2026</td>
+                <td>Cuota septiembre</td>
+                <td>29 €</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

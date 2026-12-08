@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="CSS/styles.css">
+  <link rel="icon" href="img/logo.png" type="image/x-icon">
+  <title>Titan Fitness - Clases colectivas</title>
+</head>
+<body>
+  <div class="intranet">
+
+    <!-- BARRA LATERAL -->
+    <aside class="intranet__sidebar">
+      <a class="intranet__logo" href="index.html">TITAN</a>
+      <nav aria-label="Navegación zona de socios">
+        <ul class="intranet__menu">
+          <li><a href="panel.html">Panel</a></li>
+          <li><a href="fuerza.html">Fuerza</a></li>
+          <li><a class="activo" href="clases.html">Clases</a></li>
+          <li><a href="perfil.html">Mi perfil</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="intranet__contenido">
+      <h1>Clases colectivas</h1>
+
+      <!-- DÍAS DE LA SEMANA -->
+      <nav class="filtros" aria-label="Días de la semana">
+        <a class="filtro filtro--activo" href="#lista-clases">Lun</a>
+        <a class="filtro" href="#lista-clases">Mar</a>
+        <a class="filtro" href="#lista-clases">Mié</a>
+        <a class="filtro" href="#lista-clases">Jue</a>
+        <a class="filtro" href="#lista-clases">Vie</a>
+        <a class="filtro" href="#lista-clases">Sáb</a>
+      </nav>
+
+      <!-- LISTADO DE CLASES -->
+      <section class="clases__lista" id="lista-clases" aria-label="Clases disponibles">
+        <article class="clase">
+          <div class="clase__info">
+            <h2>08:30 · Spinning</h2>
+            <p>15/20 plazas</p>
+          </div>
+          <form action="#" method="post">
+            <input type="hidden" name="clase" value="spinning-0830">
+            <button class="boton" type="submit">Reservar</button>
+          </form>
+        </article>
+
+        <article class="clase">
+          <div class="clase__info">
+            <h2>09:30 · Yoga</h2>
+            <p>Completo</p>
+          </div>
+          <button class="boton boton--completo" type="button" disabled>Completo</button>
+        </article>
+
+        <article class="clase">
+          <div class="clase__info">
+            <h2>18:00 · Boxing</h2>
+            <p>8/15 plazas</p>
+          </div>
+          <form action="#" method="post">
+            <input type="hidden" name="clase" value="boxing-1800">
+            <button class="boton" type="submit">Reservar</button>
+          </form>
+        </article>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

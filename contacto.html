@@ -26,8 +26,50 @@
   </div>
 
   <main>
+    <section class="contacto">
+      <h1>Contacto</h1>
 
+      <div class="contacto__contenido">
+        <form class="contacto__formulario" id="form-contacto" novalidate>
+          <div class="contacto__campo">
+            <label class="sr-only" for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Nombre" autocomplete="name" required>
+            <p class="contacto__error" id="error-nombre" aria-live="polite"></p>
+          </div>
 
+          <div class="contacto__campo">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Email" autocomplete="email" required>
+            <p class="contacto__error" id="error-email" aria-live="polite"></p>
+          </div>
+
+          <div class="contacto__campo">
+            <label class="sr-only" for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="6" placeholder="Mensaje" required></textarea>
+            <p class="contacto__error" id="error-mensaje" aria-live="polite"></p>
+          </div>
+
+          <button class="boton" type="submit">Enviar</button>
+          <p class="contacto__ok" id="mensaje-ok" aria-live="polite" hidden></p>
+        </form>
+
+        <div class="contacto__info">
+          <div class="contacto__mapa">
+            <iframe
+              title="Ubicación de Titan Fitness en Jaén"
+              src="https://www.openstreetmap.org/export/embed?bbox=-3.7908330559730534%2C37.775803045522146%2C-3.7873890995979314%2C37.77763051032204&amp;layer=mapnik""
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <address class="contacto__datos">
+            <p>Calle Ejemplo 12, Jaén</p>
+            <p>Tel. <a href="tel:+34953000000">953 000 000</a></p>
+            <p>L-V 07:00–22:00 · S-D 09:00–18:00</p>
+          </address>
+        </div>
+      </div>
+    </section>
   </main>
 
 
@@ -79,5 +121,6 @@
     </div>
   </footer>
 
+  <script src="JS/contacto.js"></script>
 </body>
 </html>

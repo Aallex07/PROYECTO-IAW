@@ -41,4 +41,5 @@ formulario.addEventListener("submit", function (evento) {
 
   mensajeOk.hidden = false;
   mensajeOk.textContent = "Datos correctos. Bienvenido, socio " + numero + ".";
+  window.location.href = "panel.html";
 });

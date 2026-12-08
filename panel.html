@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="CSS/styles.css">
+  <link rel="icon" href="img/logo.png" type="image/x-icon">
+  <title>Titan Fitness - Panel Principal</title>
+</head>
+<body>
+  <div class="intranet">
+
+    <!-- BARRA LATERAL -->
+    <aside class="intranet__sidebar">
+      <a class="intranet__logo" href="index.html">TITAN</a>
+      <nav aria-label="Navegación zona de socios">
+        <ul class="intranet__menu">
+          <li><a class="activo" href="panel.html">Panel</a></li>
+          <li><a href="fuerza.html">Fuerza</a></li>
+          <li><a href="clases.html">Clases</a></li>
+          <li><a href="perfil.html">Mi perfil</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="intranet__contenido">
+      <div class="panel__cabecera">
+        <h1>¡Hola, Juan!</h1>
+        <a class="boton boton--claro" href="index.html">Volver al inicio</a>
+      </div>
+
+      <!-- RESUMEN -->
+      <section class="panel__resumen" aria-label="Resumen de actividad">
+        <a class="resumen-tarjeta resumen-tarjeta--azul" href="clases.html">
+          <span class="resumen-tarjeta__titulo">Próxima clase</span>
+          <strong class="resumen-tarjeta__dato">Spinning 18:00</strong>
+        </a>
+
+        <a class="resumen-tarjeta resumen-tarjeta--oro" href="fuerza.html">
+          <span class="resumen-tarjeta__titulo">Entrenos</span>
+          <strong class="resumen-tarjeta__dato">3/5 semana</strong>
+        </a>
+
+        <a class="resumen-tarjeta resumen-tarjeta--rojo" href="perfil.html">
+          <span class="resumen-tarjeta__titulo">Asistencias</span>
+          <strong class="resumen-tarjeta__dato">12 este mes</strong>
+        </a>
+      </section>
+
+      <!-- DETALLE -->
+      <div class="panel__bloques">
+        <section class="panel__caja">
+          <h2>Mis próximas clases</h2>
+          <ul class="panel__lista">
+            <li>Hoy 18:00 · Spinning</li>
+            <li>Mañana 19:30 · CrossFit</li>
+          </ul>
+        </section>
+
+        <section class="panel__caja">
+          <h2>Progreso semanal</h2>
+          <div class="progreso__grafico" role="img" aria-label="Progreso semanal: 3 de 5 entrenamientos completados">
+            <div class="progreso__dia">
+              <div class="progreso__barra progreso__barra--activa" style="height: 75%;"></div>
+              <span>L</span>
+            </div>
+            <div class="progreso__dia">
+              <div class="progreso__barra" style="height: 20%;"></div>
+              <span>M</span>
+            </div>
+            <div class="progreso__dia">
+              <div class="progreso__barra progreso__barra--activa" style="height: 90%;"></div>
+              <span>X</span>
+            </div>
+            <div class="progreso__dia">
+              <div class="progreso__barra" style="height: 20%;"></div>
+              <span>J</span>
+            </div>
+            <div class="progreso__dia">
+              <div class="progreso__barra progreso__barra--activa" style="height: 80%;"></div>
+              <span>V</span>
+            </div>
+            <div class="progreso__dia">
+              <div class="progreso__barra" style="height: 20%;"></div>
+              <span>S</span>
+            </div>
+            <div class="progreso__dia">
+              <div class="progreso__barra" style="height: 20%;"></div>
+              <span>D</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>

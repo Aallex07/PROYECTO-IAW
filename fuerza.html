@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="CSS/styles.css">
+  <link rel="icon" href="img/logo.png" type="image/x-icon">
+  <title>Titan Fitness - Zona de fuerza</title>
+</head>
+<body>
+  <div class="intranet">
+
+    <!-- BARRA LATERAL -->
+    <aside class="intranet__sidebar">
+      <a class="intranet__logo" href="index.html">TITAN</a>
+      <nav aria-label="Navegación zona de socios">
+        <ul class="intranet__menu">
+          <li><a href="panel.html">Panel</a></li>
+          <li><a class="activo" href="fuerza.html">Fuerza</a></li>
+          <li><a href="clases.html">Clases</a></li>
+          <li><a href="perfil.html">Mi perfil</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="intranet__contenido">
+      <h1>Zona de fuerza</h1>
+
+      <!-- GRUPOS MUSCULARES -->
+      <nav class="filtros" aria-label="Grupos musculares">
+        <a class="filtro filtro--activo" href="#rutina">Pecho y tríceps</a>
+        <a class="filtro" href="#rutina">Pierna y core</a>
+        <a class="filtro" href="#rutina">Hombro y bíceps</a>
+      </nav>
+
+      <!-- TABLA DE ENTRENAMIENTO -->
+      <form id="rutina" action="#" method="post">
+        <div class="intranet__caja tabla-contenedor">
+          <table class="tabla-datos">
+            <thead>
+              <tr>
+                <th scope="col">Ejercicio</th>
+                <th scope="col">Series</th>
+                <th scope="col">Peso (kg)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Press de hombros</td>
+                <td>
+                  <input class="tabla-datos__input" type="text" name="series_press" value="4 x 10" aria-label="Series para Press de hombros">
+                </td>
+                <td>
+                  <input class="tabla-datos__input" type="number" name="peso_press" value="20" min="0" step="0.5" aria-label="Peso en kg para Press de hombros">
+                </td>
+              </tr>
+              <tr>
+                <td>Máquina de deltoides</td>
+                <td>
+                  <input class="tabla-datos__input" type="text" name="series_deltoides" value="3 x 12" aria-label="Series para Máquina de deltoides">
+                </td>
+                <td>
+                  <input class="tabla-datos__input" type="number" name="peso_deltoides" value="35" min="0" step="0.5" aria-label="Peso en kg para Máquina de deltoides">
+                </td>
+              </tr>
+              <tr>
+                <td>Curl de bíceps</td>
+                <td>
+                  <input class="tabla-datos__input" type="text" name="series_biceps" value="3 x 10" aria-label="Series para Curl de bíceps">
+                </td>
+                <td>
+                  <input class="tabla-datos__input" type="number" name="peso_biceps" value="14" min="0" step="0.5" aria-label="Peso en kg para Curl de bíceps">
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <button class="boton fuerza__boton" type="submit">Guardar entreno</button>
+      </form>
+    </main>
+
+  </div>
+</body>
+</html>
