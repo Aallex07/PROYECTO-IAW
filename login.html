@@ -26,8 +26,22 @@
   </div>
 
   <main>
+    <section class="acceso">
+      <form class="acceso__caja" id="form-acceso" novalidate>
+        <h1>Acceso socios</h1>
 
+        <label for="socio">Nº de socio</label>
+        <input id="socio" name="socio" type="text" inputmode="numeric" placeholder="12345" autocomplete="username">
+        <p class="acceso__error" id="error-socio"></p>
 
+        <label for="clave">Contraseña</label>
+        <input id="clave" name="clave" type="password" autocomplete="current-password">
+        <p class="acceso__error" id="error-clave"></p>
+
+        <button class="boton" type="submit">Entrar</button>
+        <p class="acceso__ok" id="mensaje-ok" hidden></p>
+      </form>
+    </section>
   </main>
 
 
@@ -79,5 +93,6 @@
     </div>
   </footer>
 
+  <script src="JS/login.js"></script>
 </body>
 </html>
